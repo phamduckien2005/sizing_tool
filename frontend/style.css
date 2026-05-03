@@ -1,3 +1,5 @@
+/* Banner removed - keeping only tabs and content */
+
 /* ========================================= */
 /* 1. RESET & CORE STYLES                    */
 /* ========================================= */
@@ -9,24 +11,9 @@
 }
 
 body {
-    background-color: #f0f2f5;
-    color: #333;
-    font-size: 14px;
-}
-
-/* ========================================= */
-/* 2. LAYOUT (HEADER, BANNER, SIDEBAR)       */
-/* ========================================= */
-.banner {
-    width: 100%;
-    height: 220px;
-    overflow: hidden;
-}
-
-.banner-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
 }
 
 .header {
@@ -36,7 +23,7 @@ body {
     box-shadow: 0 2px 4px rgba(0,0,0,0.03);
     position: sticky;
     top: 0;
-    z-index: 100;
+    z-index: 101;
 }
 
 .container {
@@ -177,6 +164,13 @@ body {
     position: sticky;
     top: 56px;
     z-index: 99;
+}
+
+/* Main content region */
+main.main-content {
+    margin-top: 0;
+    position: relative;
+    z-index: 2;
 }
 
 .content { flex: 1; padding: 25px; min-height: 600px; }
@@ -882,6 +876,8 @@ body.role-user .admin-note,
     max-width: 1400px;
     margin: 30px auto;
     padding: 0 30px;
+    position: relative;
+    z-index: 2;
 }
 
 .project-list-header {
